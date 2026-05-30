@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="POST">
+        {% csrf_token %}
+        <label for="na">select webpage name   </label>
+        <select id="na" name="na">
+            {% for WO in AWO %}
+            <option value="{{WO.id}}">{{WO.name}}</option>
+            {% endfor %}
+        </select><br>
+        <br>
+        <label for="au">enter author name</label>
+        <input type="text" name="author" id="au">
+<br><br>
+        <Label for="date">date </Label>
+        <input type="date" name="da" id="date"><br><br>
+        <input type="submit" value="insert-access">
+    </form>
+</body>
+</html>

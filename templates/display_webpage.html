@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>display webpage</h1>
+    <table align="center" border="2px solid black">
+        <thead>
+            <tr>
+                <th>topic name</th>
+                <th>name</th>
+                <th>url</th>
+                <th>email</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for wo in EWQS %}
+            <tr>
+                <td>{{wo.topic_name.topic_name}}</td>
+                <td>{{wo.name}}</td>
+                <td>{{wo.url}}</td>
+                <td>{{wo.email}}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+</body>
+</html>

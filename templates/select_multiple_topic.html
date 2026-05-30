@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <form method="POST">
+            {% csrf_token %}
+            <label for="LTN">select topic name</label>
+            <select name="LTN" id="LTN" multiple>
+                {% for TO in ATO %}
+                <option value="{{TO.topic_name}}">{{TO.topic_name}}</option>
+
+                {% endfor %}
+            </select>
+            <br>
+            <br>
+            <input type="submit" value="select_topic">
+        </form>
+    </center>
+</body>
+</html>

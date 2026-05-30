@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>insert webpage</h1>
+        <form method="POST">
+            {% csrf_token %}
+            <h1></h1>
+            <label for="tn">select topic name </label>
+            <select name="tn" id="tn">
+                <option value="">------------------</option>
+            {% for TO in ATO %}
+                <option value="{{TO.topic_name}}">{{TO.topic_name}}</option>
+            {% endfor %}
+            </select>
+            <br>
+            <br>
+            <label for="name">name </label>
+            <input type="text" name="na" id="name">
+            <br>
+            <br>
+            <label for="url">url </label>
+            <input type="url" name="ur" id="url">
+            <br>
+            <br>
+            <label for="email">email </label>
+            <input type="email" name="em" id="email">
+            <br>
+            <br>
+            <input type="submit" value="insert_webpage">
+        </form>
+    </center>
+</body>
+</html>
